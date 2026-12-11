@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abouts.me/sitemap.xml
+Sitemap: https://drvamseedharkonati.com/sitemap.xml
